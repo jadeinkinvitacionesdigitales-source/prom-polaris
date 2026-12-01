@@ -5,6 +5,20 @@ const intro = document.querySelector('#intro');
 const invite = document.querySelector('#invite');
 const openButton = document.querySelector('#open');
 const openingVideo = document.querySelector('#opening-video');
+const music = document.querySelector('#music');
+const musicToggle = document.querySelector('#music-toggle');
+function updateMusicButton() {
+  musicToggle.textContent = music.paused ? 'Reproducir música' : 'Pausar música';
+}
+music.addEventListener('play', updateMusicButton);
+music.addEventListener('pause', updateMusicButton);
+musicToggle.addEventListener('click', () => {
+  if (music.paused) {
+    music.play().catch(updateMusicButton);
+  } else {
+    music.pause();
+  }
+});
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const sections = new IntersectionObserver((entries, observer) => {
     for (const entry of entries) {
@@ -36,6 +50,7 @@ openingVideo.addEventListener('error', () => {
 openButton.addEventListener('click', () => {
   intro.classList.add('playing');
   openButton.hidden = true;
+  music.play().catch(updateMusicButton);
   openingVideo.play().catch(finishOpening);
 }, {once:true});
 

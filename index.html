@@ -17,16 +17,17 @@
 <meta property="og:image:alt" content="Prom Polaris, 19 de diciembre a las 8:00 p. m. en Salón Cargo, bajo un cielo estrellado">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="estilo.css?v=2">
-<script src="app.js?v=2" defer></script>
+<script src="app.js?v=3" defer></script>
 </head>
 <body>
 <div id="stars" aria-hidden="true"></div>
 <section class="intro" id="intro" aria-label="Sobre de la invitación">
   <div class="video-cover">
-    <video id="opening-video" src="apertura.mp4" poster="sobre-poster.webp" preload="none" playsinline aria-label="Animación de apertura del sobre"></video>
+    <video id="opening-video" src="apertura.mp4" poster="sobre-poster.webp" preload="none" playsinline muted aria-label="Animación de apertura del sobre"></video>
     <button class="video-trigger" id="open" type="button">Abrir invitación</button>
   </div>
 </section>
+<audio id="music" src="van-gogh-instrumental.mp3" preload="none" loop></audio>
 <main id="invite" hidden>
   <section class="hero panel">
     <p class="eyebrow">Promoción 2026</p>
@@ -34,6 +35,7 @@
     <div class="ornament" aria-hidden="true">✦</div>
     <p class="subtitle">Noche estrellada de Van Gogh</p>
     <p class="eyebrow">Sábado 19 de diciembre</p>
+    <button class="button ghost" id="music-toggle" type="button">Reproducir música</button>
     <a class="down" href="#bienvenida" aria-label="Leer la invitación">⌄</a>
   </section>
   <section class="panel" id="bienvenida">
