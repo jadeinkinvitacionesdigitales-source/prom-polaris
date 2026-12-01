@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prom Polaris · Promoción 2026</title>
+<meta name="description" content="Una noche estrellada para celebrar nuestra graduación. 19 de diciembre de 2026, 8:00 p. m., Salón Cargo.">
+<meta property="og:title" content="Prom Polaris · Promoción 2026">
+<meta property="og:description" content="Una noche estrellada para celebrar nuestra graduación. 19 de diciembre de 2026, 8:00 p. m., Salón Cargo.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jadeinkinvitacionesdigitales-source.github.io/prom-polaris/">
+<meta property="og:url" content="https://jadeinkinvitacionesdigitales-source.github.io/prom-polaris/">
+<meta property="og:image" content="https://jadeinkinvitacionesdigitales-source.github.io/prom-polaris/vista-previa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prom Polaris, 19 de diciembre a las 8:00 p. m. en Salón Cargo, bajo un cielo estrellado">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="estilo.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div id="stars" aria-hidden="true"></div>
+<section class="intro" id="intro" aria-label="Sobre de la invitación">
+  <p class="eyebrow">Invitación de graduación</p>
+  <h1>Prom <em>Polaris</em></h1>
+  <div class="video-cover">
+    <video id="opening-video" src="apertura.mp4" poster="sobre-poster.webp" preload="none" playsinline aria-label="Animación de apertura del sobre"></video>
+    <button class="video-trigger" id="open">Toca para ver la invitación</button>
+  </div>
+  <button class="skip-video" id="skip-video" type="button" hidden>Ver invitación</button>
+</section>
+<main id="invite" hidden>
+  <section class="hero panel">
+    <p class="eyebrow">Promoción 2026</p>
+    <h2 id="title" tabindex="-1">Prom <em>Polaris</em></h2>
+    <div class="ornament" aria-hidden="true">✦</div>
+    <p class="subtitle">Noche estrellada de Van Gogh</p>
+    <p class="eyebrow">Sábado 19 de diciembre</p>
+    <a class="down" href="#bienvenida" aria-label="Leer la invitación">⌄</a>
+  </section>
+  <section class="panel" id="bienvenida">
+    <div class="ornament" aria-hidden="true">✧</div>
+    <h2>Bienvenidos</h2>
+    <p>Cerramos una etapa llena de aprendizajes, retos y memorias inolvidables. Queremos celebrarlo contigo en una noche mágica, bajo un cielo estrellado.</p>
+  </section>
+  <section class="panel light event-art" id="evento">
+    <div class="ornament" aria-hidden="true">✦</div><h2>Detalles del evento</h2>
+    <dl><div><dt>Fecha</dt><dd>19 de diciembre de 2026</dd></div><div><dt>Hora</dt><dd>8:00 p. m.</dd></div><div><dt>Lugar</dt><dd>Salón Cargo</dd></div><div><dt>Vestimenta</dt><dd>Formal</dd></div></dl>
+  </section>
+  <section class="panel">
+    <p class="eyebrow">Ubicación</p><h2>Cómo llegar</h2><p>Salón Cargo</p>
+    <div class="actions"><a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Sal%C3%B3n%20Cargo%20Panam%C3%A1" target="_blank" rel="noopener">Google Maps</a><a class="button ghost" href="https://waze.com/ul?q=Sal%C3%B3n%20Cargo%20Panam%C3%A1" target="_blank" rel="noopener">Waze</a></div>
+  </section>
+  <section class="panel">
+    <p class="eyebrow">Cuenta regresiva</p><h2>La gran noche</h2>
+    <div class="count" id="count"><div><strong>00</strong>Días</div><div><strong>00</strong>Horas</div><div><strong>00</strong>Min</div><div><strong>00</strong>Seg</div></div>
+    <a class="button ghost" href="prom-polaris.ics" download>Agregar al calendario</a>
+  </section>
+  <section class="panel dress-panel">
+    <p class="eyebrow">Código de vestimenta</p><h2>Formal</h2>
+    <div class="ornament" aria-hidden="true">✦</div>
+    <div class="dress-layout">
+      <img class="dress-art" src="pareja-formal.webp" alt="Pareja con traje azul y vestido de gala azul y dorado" width="460" height="760" loading="lazy">
+      <div><p>Traje formal o vestido de gala.</p>
+        <div class="palette" aria-label="Paleta sugerida"><span style="--tone:#071938">Azul noche</span><span style="--tone:#1269c7">Azul intenso</span><span style="--tone:#eab34d">Dorado</span><span style="--tone:#fff1d3">Crema</span></div>
+      </div>
+    </div>
+  </section>
+  <section class="panel" id="galeria">
+    <div class="ornament" aria-hidden="true">✦</div><h2>Galería de fotos</h2>
+    <p id="gallery-note">El enlace al álbum de Prom Polaris está pendiente.</p>
+    <img id="qr" hidden alt="Escanea este código QR para abrir el álbum de Prom Polaris" width="200" height="200">
+    <a class="button" id="gallery-link" hidden>Abrir álbum</a>
+  </section>
+  <section class="panel rsvp-art" id="confirmacion">
+    <div class="ornament" aria-hidden="true">✦</div><h2>Confirma tu asistencia</h2><p>Tu presencia hará esta noche aún más especial.</p>
+    <form id="rsvp">
+      <label for="name">Nombre completo</label><input id="name" required autocomplete="name" maxlength="100" placeholder="Escribe tu nombre">
+      <fieldset><legend>¿Nos acompañas?</legend><label><input type="radio" name="answer" value="Sí, asistiré" required> Sí, asistiré</label><label><input type="radio" name="answer" value="No podré asistir"> No podré asistir</label></fieldset>
+      <button class="button" type="submit" disabled>Confirmar por WhatsApp</button><p id="rsvp-note" class="note">El número de confirmación está pendiente.</p>
+    </form>
+  </section>
+  <footer>Prom Polaris · Promoción 2026</footer>
+</main>
+<noscript><style>.intro{display:none}main[hidden]{display:block}</style></noscript>
+</body></html>
