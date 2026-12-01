@@ -5,7 +5,6 @@ const intro = document.querySelector('#intro');
 const invite = document.querySelector('#invite');
 const openButton = document.querySelector('#open');
 const openingVideo = document.querySelector('#opening-video');
-const skipVideo = document.querySelector('#skip-video');
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const sections = new IntersectionObserver((entries, observer) => {
     for (const entry of entries) {
@@ -34,12 +33,9 @@ openingVideo.addEventListener('ended', finishOpening);
 openingVideo.addEventListener('error', () => {
   if (intro.classList.contains('playing')) finishOpening();
 });
-skipVideo.addEventListener('click', finishOpening);
 openButton.addEventListener('click', () => {
   intro.classList.add('playing');
   openButton.hidden = true;
-  skipVideo.hidden = false;
-  skipVideo.focus({preventScroll:true});
   openingVideo.play().catch(finishOpening);
 }, {once:true});
 

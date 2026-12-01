@@ -16,19 +16,16 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Prom Polaris, 19 de diciembre a las 8:00 p. m. en Salón Cargo, bajo un cielo estrellado">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="estilo.css">
-<script src="app.js" defer></script>
+<link rel="stylesheet" href="estilo.css?v=2">
+<script src="app.js?v=2" defer></script>
 </head>
 <body>
 <div id="stars" aria-hidden="true"></div>
 <section class="intro" id="intro" aria-label="Sobre de la invitación">
-  <p class="eyebrow">Invitación de graduación</p>
-  <h1>Prom <em>Polaris</em></h1>
   <div class="video-cover">
     <video id="opening-video" src="apertura.mp4" poster="sobre-poster.webp" preload="none" playsinline aria-label="Animación de apertura del sobre"></video>
-    <button class="video-trigger" id="open">Toca para ver la invitación</button>
+    <button class="video-trigger" id="open" type="button">Abrir invitación</button>
   </div>
-  <button class="skip-video" id="skip-video" type="button" hidden>Ver invitación</button>
 </section>
 <main id="invite" hidden>
   <section class="hero panel">
