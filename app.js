@@ -1,6 +1,5 @@
 const eventDate = new Date('2026-12-19T20:00:00-05:00');
 const galleryUrl = 'https://drive.google.com/drive/folders/1oH25SmwTEkG-H5HlpXu9uAm3g4l6gBRA?usp=sharing';
-const whatsappNumber = '';
 const intro = document.querySelector('#intro');
 const invite = document.querySelector('#invite');
 const openButton = document.querySelector('#open');
@@ -83,22 +82,3 @@ if (galleryUrl) {
   qr.hidden = false;
   document.querySelector('#gallery-note').textContent = 'Escanea el código con la cámara o toca el botón para abrir el álbum.';
 }
-const form = document.querySelector('#rsvp');
-if (whatsappNumber) {
-  form.querySelector('button').disabled = false;
-  document.querySelector('#rsvp-note').hidden = true;
-  form.addEventListener('submit', (event) => {
-    event.preventDefault();
-    const name = document.querySelector('#name');
-    if (!name.value.trim()) {
-      name.setCustomValidity('Escribe tu nombre completo.');
-      name.reportValidity();
-      return;
-    }
-    const answer = new FormData(form).get('answer');
-    const message = `Prom Polaris · Confirmación\nNombre: ${name.value.trim()}\nAsistencia: ${answer}`;
-    window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
-  });
-  document.querySelector('#name').addEventListener('input', (event) => event.target.setCustomValidity(''));
-}
-
